@@ -47,4 +47,4 @@ jobs:
         with:
           name: mobile-proxy-release-apk
           path: project/app/build/outputs/apk/release/*.apk
-          if-no-files-found: warnname: Build Android APK
+          if-no-files-found: warn
