@@ -14,7 +14,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unpack Android project archive
-        run: unzip -o MobileProxyAndroid.zip -d project
+        run: |
+          base64 -d project_bundle.txt > MobileProxyAndroid.zip
+          unzip -o MobileProxyAndroid.zip -d project
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
